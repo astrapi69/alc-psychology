@@ -146,8 +146,7 @@ sets:
       Wiederholung mit benotetem Test. Es prüft den Grundstoff von Anfang
       an über Verständnis statt über Jahreszahlen und Namen und nutzt die
       neu verfügbaren Aufgabentypen Leseverständnis, Kategorisierung,
-      Fehlerkorrektur und benotetes Quiz. Hintergrund und Messung: Issue
-      #21.
+      Fehlerkorrektur und benotetes Quiz.
     tags:
       - beginner
       - psychology
