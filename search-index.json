@@ -1,6 +1,6 @@
 {
   "repo": "astrapi69/alc-psychology",
-  "generated": "2026-10-10T07:13:39Z",
+  "generated": "2026-12-26T10:47:57Z",
   "schema_version": "1.0",
   "sets": [
     {
@@ -91,7 +91,7 @@
     {
       "id": "psych-grundlagen-from-de",
       "name": "Psychologie: Verständnis-Grundlagen",
-      "description": "Neues verständnisorientiertes Grundlagen-Set (4 Lektionen), auf Deutsch erklärt: Psychologie als empirische Wissenschaft, Konditionierung und Modelllernen, Gedächtnis und Emotion sowie eine Wiederholung mit benotetem Test. Es prüft den Grundstoff von Anfang an über Verständnis statt über Jahreszahlen und Namen und nutzt die neu verfügbaren Aufgabentypen Leseverständnis, Kategorisierung, Fehlerkorrektur und benotetes Quiz. Hintergrund und Messung: Issue #21.",
+      "description": "Neues verständnisorientiertes Grundlagen-Set (4 Lektionen), auf Deutsch erklärt: Psychologie als empirische Wissenschaft, Konditionierung und Modelllernen, Gedächtnis und Emotion sowie eine Wiederholung mit benotetem Test. Es prüft den Grundstoff von Anfang an über Verständnis statt über Jahreszahlen und Namen und nutzt die neu verfügbaren Aufgabentypen Leseverständnis, Kategorisierung, Fehlerkorrektur und benotetes Quiz.",
       "source_language": "de",
       "target_language": "de",
       "level": "a1",
